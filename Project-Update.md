@@ -1,0 +1,1 @@
+We got our code working for the arduino. It turns out I forgot to ground it (my bad). We are testing the code with a button, and hopefully in the future we will be able to incorporate the IR remote.
